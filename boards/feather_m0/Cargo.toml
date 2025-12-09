@@ -15,6 +15,9 @@ version = "0.19.2"
 [package.metadata]
 chip = "ATSAMD21G18A"
 
+[dependencies]
+embedded-timers = "0.4.0"
+
 [dependencies.cortex-m-rt]
 optional = true
 version = "0.7"
@@ -40,6 +43,11 @@ version = "0.3.1"
 [dependencies.embedded-sdmmc]
 optional = true
 version = "0.3"
+
+[dependencies.async-embedded-sdmmc]
+path = "../../../async-sdmmc"
+default-features = false
+features = ["async", "embedded-hal-async"]
 
 [dev-dependencies]
 cortex-m = "0.7"
